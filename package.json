@@ -1,0 +1,63 @@
+{
+	"name": "n8n-nodes-subtext",
+	"version": "1.0.0",
+	"description": "n8n community node for Subtext: extract YouTube transcripts, caption languages, and viewer comments with replies",
+	"license": "MIT",
+	"homepage": "https://subtextapi.com/n8n-youtube-transcript",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"subtext",
+		"youtube",
+		"transcript",
+		"subtitles",
+		"captions",
+		"comments"
+	],
+	"author": {
+		"name": "Vladimir Saraniuk",
+		"email": "support@subtextapi.com",
+		"url": "https://subtextapi.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/vsaranyuk/n8n-nodes-subtext.git"
+	},
+	"bugs": {
+		"url": "https://github.com/vsaranyuk/n8n-nodes-subtext/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test test/*.test.cjs",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SubtextApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Subtext/Subtext.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.5",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"engines": {
+		"node": ">=20.15"
+	}
+}

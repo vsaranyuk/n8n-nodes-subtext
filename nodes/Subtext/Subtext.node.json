@@ -1,0 +1,19 @@
+{
+	"node": "n8n-nodes-subtext.subtext",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Data & Storage", "Development"],
+	"alias": ["YouTube", "Transcript", "Captions", "Subtitles", "Comments"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://subtextapi.com/api#auth"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://subtextapi.com/n8n-youtube-transcript"
+			}
+		]
+	}
+}
