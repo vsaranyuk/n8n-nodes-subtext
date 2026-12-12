@@ -33,7 +33,7 @@
 		"lint": "n8n-node lint",
 		"lint:fix": "n8n-node lint --fix",
 		"test": "node --test test/*.test.cjs",
-		"prepublishOnly": "n8n-node prerelease"
+		"prepublishOnly": "npm run lint && npm run build && npm test"
 	},
 	"files": [
 		"dist"
